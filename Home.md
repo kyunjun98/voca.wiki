@@ -1,7 +1,7 @@
 # 프로그램 개발
 ## ● Home
 #### 1. 벤치마킹 개요
-[네이버 단어장](wordbook.naver.com)
+[네이버 단어장](http://wordbook.naver.com/)
 
 #### 2. 주요 개발 내용
 #### 3. 목차
