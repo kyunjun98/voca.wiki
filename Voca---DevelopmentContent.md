@@ -31,5 +31,5 @@ MVC, MYSQL DB, JAVA, JSP, CSS
 `2019-10-09` (추가) 파라메타가 안맞을경우 확인해달라는 콘솔창에 전달.
 
 #### 4. AAR
-![AAR](http://github.com/kyunjun98/voca/blob/master/AAR.jpg)
+![AAR](https://github.com/kyunjun98/voca/blob/master/AAR.jpg)
 
